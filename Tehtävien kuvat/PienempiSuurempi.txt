@@ -1,0 +1,8 @@
+let luku1 = 4;
+let luku2 = 6;
+
+if (luku1 > luku2){
+	console.log("Suurempi luku on ", luku1);
+} else {
+	console.log("Suurempi luku on ", luku2);
+}
